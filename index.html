@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Torres de Hanoi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-tower"></i> Torres de Hanoi</h1>
+            <p class="subtitle">Mueve todos los discos de la torre izquierda a la derecha, siguiendo las reglas del juego</p>
+        </header>
+
+        <div class="game-info">
+            <div class="info-box">
+                <h3><i class="fas fa-info-circle"></i> Instrucciones</h3>
+                <ul>
+                    <li>Solo puedes mover un disco a la vez</li>
+                    <li>No puedes colocar un disco más grande sobre uno más pequeño</li>
+                    <li>Mueve todos los discos de la primera torre a la tercera torre</li>
+                    <li>Haz clic en un disco para seleccionarlo, luego en una torre para moverlo</li>
+                </ul>
+            </div>
+            
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-label">Movimientos:</span>
+                    <span id="move-counter" class="stat-value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Discos:</span>
+                    <div class="disk-selector">
+                        <button id="decrease-disks" class="disk-btn"><i class="fas fa-minus"></i></button>
+                        <span id="disk-count" class="disk-count">3</span>
+                        <button id="increase-disks" class="disk-btn"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <button id="reset-btn" class="reset-btn"><i class="fas fa-redo"></i> Reiniciar</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-container">
+            <div class="towers-container" id="towers-container">
+                <!-- Las torres se generarán con JavaScript -->
+            </div>
+        </div>
+
+        <div class="message-container" id="message-container">
+            <!-- Mensajes del juego aparecerán aquí -->
+        </div>
+
+        <div class="rules">
+            <h3><i class="fas fa-gamepad"></i> Reglas del Juego</h3>
+            <p>Las Torres de Hanoi es un rompecabezas matemático inventado en 1883 por el matemático francés Édouard Lucas. 
+            El objetivo es mover toda la pila de discos de la primera torre a la tercera torre, siguiendo estas reglas simples:</p>
+            <ol>
+                <li>Solo se puede mover un disco a la vez.</li>
+                <li>Cada movimiento consiste en tomar el disco superior de una de las pilas y colocarlo en la parte superior de otra pila.</li>
+                <li>Ningún disco puede colocarse encima de un disco más pequeño.</li>
+            </ol>
+            <p class="solution-note">Con 3 discos, la solución óptima requiere <strong>7 movimientos</strong>. Con N discos, se requieren 2^N - 1 movimientos.</p>
+        </div>
+
+        <footer>
+            <p>Desarrollo Web - Torres de Hanoi</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
